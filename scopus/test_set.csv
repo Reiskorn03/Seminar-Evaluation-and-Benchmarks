@@ -1,0 +1,13 @@
+paper,id,published,title
+OSWorld,2404.07972,2024-04-11,OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments
+AndroidWorld,2405.14573,2024-05-23,AndroidWorld: A Dynamic Benchmarking Environment for Autonomous Agents
+WebArena,2307.13854,2023-07-25,WebArena: A Realistic Web Environment for Building Autonomous Agents
+Mind2Web,2306.06070,2023-06-09,Mind2Web: Towards a Generalist Agent for the Web
+DevicesWorld,2607.13465,2026-07-15,DevicesWorld: Benchmarking Cross-Device Agents in Heterogeneous Environments
+SimuHome,2509.24282,2025-09-29,SimuHome: A Temporal- and Environment-Aware Benchmark for Smart Home LLM Agents
+SMH-Bench,2606.01912,2026-06-01,SMH-Bench: Benchmarking LLM Agents for Environment-Grounded Reasoning and Action in Smart Homes
+WASP,2504.18575,2025-04-22,WASP: Benchmarking Web Agent Security Against Prompt Injection Attacks
+SafeAgentBench,2412.13178,2024-12-17,SafeAgentBench: A Benchmark for Safe Task Planning of Embodied LLM Agents
+tau-bench,2406.12045,2024-06-17,$τ$-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains
+Reliability study,2604.17849,2026-04-20,On the Reliability of Computer Use Agents
+VeriGUI,2604.05477,2026-04-07,Don't Act Blindly: Robust GUI Automation via Action-Effect Verification and Self-Correction
